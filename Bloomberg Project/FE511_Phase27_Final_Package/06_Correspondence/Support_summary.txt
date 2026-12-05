@@ -1,0 +1,2 @@
+Bloomberg PORT support correspondence summary (from email text supplied in conversation; not original email file).
+Reference H#1345574384. Support attributed SPX unavailable status to entitlements, suggested B500 Index as a proxy, and described Aggregate, TEV, Performance/Total Return and Returns-Based Attribution configuration. Support indicated that ex-ante TEV differs from realized tracking error and offered a follow-up Zoom session. B500 was subsequently used successfully in PORT. No original email headers or attachment file are included.
